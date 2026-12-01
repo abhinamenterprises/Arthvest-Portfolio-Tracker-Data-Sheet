@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "Google Sheets published CSV",
-  "fetchedAt": "2026-11-30T12:49:13.170Z",
-  "asOfDate": "2026-11-30",
+  "fetchedAt": "2026-12-01T00:11:02.052Z",
+  "asOfDate": "2026-12-01",
   "timezone": "Asia/Kolkata",
   "prices": {
     "TCS": 2600.2,
@@ -2600,6 +2600,7 @@
     "ZYDUSLIFE": 1177.4,
     "ZYDUSWELL": 457.05,
     "BELDING": 759,
+    "IIRM": 113,
     "MON100": 306.11,
     "MOM100": 68.02,
     "NIFTYIETF": 295,
@@ -2690,7 +2691,9 @@
     "SENSEXADD": 87.05,
     "PSUBANKADD": 97.8,
     "PVTBANKADD": 32.18,
+    "KHAZANCHI": 713.8,
     "QUAL30IETF": 21.2,
+    "BONDADA": 270,
     "MIDCAPBETA": 232,
     "SENSEXETF": 88.09,
     "ITETF": 35.53,
