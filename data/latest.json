@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Google Sheets published CSV",
-  "fetchedAt": "2026-12-29T10:20:42.312Z",
+  "fetchedAt": "2026-12-29T18:11:47.021Z",
   "asOfDate": "2026-12-29",
   "timezone": "Asia/Kolkata",
   "prices": {
@@ -2589,7 +2589,6 @@
     "ZUARIIND": 215.55,
     "ZYDUSLIFE": 1307.9,
     "ZYDUSWELL": 432.3,
-    "TANFACIND": 3400,
     "BELDING": 764.35,
     "INDTONER": 50.05,
     "IIRM": 114,
