@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "Google Sheets published CSV",
-  "fetchedAt": "2026-12-30T17:40:25.276Z",
-  "asOfDate": "2026-12-30",
+  "fetchedAt": "2026-12-30T18:35:58.553Z",
+  "asOfDate": "2026-12-31",
   "timezone": "Asia/Kolkata",
   "prices": {
     "TCS": 2432.4,
